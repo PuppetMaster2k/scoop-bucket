@@ -1,11 +1,11 @@
 {
-    "version": "0.47.0",
+    "version": "0.48.0",
     "homepage": "https://github.com/PuppetMaster2k/apeirogon",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.47.0/apeirogon-v0.47.0-x86_64-pc-windows-msvc.zip",
-            "hash": "f2d16ea80f493881a33b573244e4906003fe476107aec62aeb77ede4a039afb1"
+            "url": "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.48.0/apeirogon-v0.48.0-x86_64-pc-windows-msvc.zip",
+            "hash": "cfb8d228c2ae60c4240333bf5b2f00f0cf878d1af099befe010e1eefa73f70da"
         }
     },
     "bin": ["apeirogond.exe", "a7n.exe", "a7n-gui.exe"],
